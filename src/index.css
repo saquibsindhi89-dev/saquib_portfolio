@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  --color-page: #f4f6f2;
+  --color-ink: #161b19;
+  --color-muted: #515d56;
+  --color-brand: #19634b;
+  --color-line: #dce4dc;
+  --color-tint: #e4f0e8;
+  --color-band: #eaf1eb;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-page font-sans text-ink antialiased; }
+section[id], div[id] { scroll-margin-top: 24px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
